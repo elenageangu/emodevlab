@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The [PI Name] Developmental Psychology Lab</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use the 'Inter' font and a soft, approachable theme palette -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#06b6d4', // Cyan 500
+                        'secondary-bg': '#f0f9ff', // Sky 50
+                        'text-main': '#1f2937', // Dark Gray
+                        'text-light': '#6b7280', // Medium Gray
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-white text-text-main font-sans antialiased">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-lg">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-extrabold text-primary hover:text-text-main transition duration-200 tracking-wide">
+                The [PI Name] Lab
+            </a>
+            <div class="hidden sm:flex space-x-6 text-sm font-medium">
+                <a href="#overview" class="text-text-light hover:text-primary transition duration-200">Overview</a>
+                <a href="#news" class="text-text-light hover:text-primary transition duration-200">News</a>
+                <a href="#platform" class="text-text-light hover:text-primary transition duration-200">EgoActive Platform</a>
+                <!-- UPDATED Nav Link -->
+                <a href="#dataset" class="text-text-light hover:text-primary transition duration-200">EgoActive Dataset</a>
+                <a href="#research" class="text-text-light hover:text-primary transition duration-200">Research</a>
+                <a href="#people" class="text-text-light hover:text-primary transition duration-200">People</a>
+                <a href="#publications" class="text-text-light hover:text-primary transition duration-200">Publications</a>
+                <a href="#contact" class="text-text-light hover:text-primary transition duration-200">Contact Us</a>
+            </div>
+            <div class="sm:hidden">
+                <button class="text-text-main hover:text-primary focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- 1. Hero / Lab Mission Section -->
+        <section id="hero" class="py-20 md:py-32 text-center flex flex-col items-center justify-center min-h-[calc(100vh-6rem)]">
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold mb-4 leading-tight text-text-main">
+                <span class="text-primary block">Understanding How Minds Grow.</span>
+            </h1>
+            <p class="max-w-3xl text-xl text-text-light mb-8">
+                We study the development of social, cognitive, and linguistic abilities in infants and children to inform educational practices and clinical interventions.
+            </p>
+            <a href="#overview" class="inline-block px-8 py-3 text-lg font-semibold bg-primary text-white rounded-full shadow-lg shadow-primary/50 hover:bg-cyan-600 transition duration-300 transform hover:scale-[1.02]">
+                Learn About Our Approach
+            </a>
+        </section>
+
+        <!-- --- -->
+
+        <!-- 2. Research Overview Section -->
+        <section id="overview" class="py-16 border-t border-gray-200">
+            <h2 class="text-4xl font-bold text-center mb-8 text-text-main">Research Overview</h2>
+            <div class="max-w-3xl mx-auto text-lg text-text-light leading-relaxed space-y-4">
+                <p>
+                    Our research programme explores how infants learn about people — how they perceive, interpret, and respond to others’ emotions, actions, and intentions in both controlled and naturalistic contexts.
+                </p>
+                <p>
+                    By combining <strong>behavioural</strong>, <strong>eye-tracking</strong>, <strong>psychophysiological</strong>, and <strong>real-world wearable-sensor</strong> methods, our lab aims to understand how early perceptual, affective, and motor systems support the development of social understanding and prosocial behaviour.
+                </p>
+            </div>
+        </section>
+
+        <!-- --- -->
+        
+        <!-- 3. Lab News Section -->
+        <section id="news" class="py-16 border-t border-gray-200">
+            <h2 class="text-4xl font-bold text-center mb-12 text-text-main">Lab News & Spotlight</h2>
+            <div class="max-w-3xl mx-auto p-6 bg-secondary-bg rounded-2xl shadow-xl border-l-4 border-primary">
+                <h3 class="text-2xl font-bold text-text-main mb-3">Interview: The EgoActive Wearable System</h3>
+                <p class="text-text-light mb-4">
+                    Our lab's recent work on the <strong>EgoActive</strong> system, designed for capturing real-world infant experiences, was recently featured in an interview on Faculti.net.
+                </p>
+                <a href="https://faculti.net/egoactive-integrated-wireless-wearable-sensors-for-capturing-infant-egocentric-auditory-visual-statistics-and-autonomic-nervous-system-function-in-the-wild" target="_blank" class="font-medium text-primary hover:text-cyan-600 transition duration-200">
+                    Read the full interview &rarr;
+                </a>
+            </div>
+        </section>
+
+        <!-- --- -->
+
+        <!-- 4. Platform Spotlight Section -->
+        <section id="platform" class="py-16 border-t border-gray-200">
+            <!-- UPDATED Heading -->
+            <h2 class="text-4xl font-bold text-center mb-12 text-text-main">EgoActive Platform</h2>
+            
+            <p class="max-w-3xl mx-auto text-lg text-text-light leading-relaxed text-center mb-12">
+                A key part of our work is developing novel tools that bridge developmental psychology and computer science. Our EgoActive platform is a prime example, designed for high-resolution, naturalistic data capture.
+            </p>
+
+            <!-- Two-column layout for Devices vs Algorithms -->
+            <div class="grid md:grid-cols-2 gap-8 items-start">
+                
+                <!-- Column 1: Devices (Hardware) -->
+                <div class="p-8 rounded-2xl shadow-2xl bg-white border-t-4 border-primary h-full">
+                    <div class="flex items-center mb-4">
+                        <svg class="w-12 h-12 text-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V18m1.5 1.5v-1.5m3 1.5v-1.5m3 1.5v-1.5m3 1.5v-1.5m-15-6H6v1.5h.75V12m3 0H9v1.5h.75V12m3 0h-.75v1.5H12V12m3 0h-.75v1.5h.75V12m3 0h-.75v1.5h.75V12m-3-3.75h.75v1.5h-.75v-1.5m-3 0h.75v1.5h-.75v-1.5m-3 0h.75v1.5h-.75v-1.5m-3 0h.75v1.5H6v-1.5m9 3.75h.75v1.5h-.75v-1.5m-3 0h.75v1.5h-.75v-1.5m-3 0h.75v1.5h-.75v-1.5m15-3.75h-1.5v-1.5H18v1.5m-3 0h-1.5v-1.5H15v1.5m-3 0h-1.5v-1.5H12v1.5m-3 0H7.5v-1.5H9v1.5m-3 0H4.5v-1.5H6v1.5m-3 6v-1.5H3v1.5m15 0v-1.5h-1.5v1.5M15 18v-1.5h-1.5V18M12 18v-1.5h-1.5V18M9 18v-1.5H7.5V18M6 18v-1.5H4.5V18M3 12v-1.5H1.5V12M21 12v-1.5h1.5V12M18 8.25v-1.5h1.5v1.5M6 8.25v-1.5H4.5v1.5M12 3v-1.5h1.5V3M12 21v-1.5h1.5V21" />
+                        </svg>
+                        <h3 class="text-2xl font-bold text-text-main ml-3">The Devices (Hardware)</h3>
+                    </div>
+                    <p class="text-text-light mb-4">
+                        The platform integrates multiple wearable sensors to capture a rich, first-person view of an infant's experience.
+                    </p>
+                    <ul class="list-disc list-inside text-text-light space-y-2">
+                        <li>Synchronized head-mounted cameras (egocentric video)</li>
+                        <li>Body-worn physiology sensors (ECG, EDA)</li>
+                        <li>Integrated audio capture</li>
+                        <li>Wireless, lightweight, and infant-friendly design</li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: Algorithms (Software) -->
+                <div class="p-8 rounded-2xl shadow-2xl bg-white border-t-4 border-primary h-full">
+                    <div class="flex items-center mb-4">
+                        <svg class="w-12 h-12 text-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5 0-4.5 16.5" />
+                        </svg>
+                        <h3 class="text-2xl font-bold text-text-main ml-3">The Algorithms (Software)</h3>
+                    </div>
+                    <p class="text-text-light mb-4">
+                        We develop and open-source computational methods to analyze this complex, multimodal data.
+                    </p>
+                    <ul class="list-disc list-inside text-text-light space-y-2">
+                        <li>Automatic Sustained Attention Prediction (ASAP)</li>
+                        <li>Open-source ECG/physiology processing pipelines</li>
+                        <li>Models for dynamic social interactions</li>
+                        <li>Large-scale data analysis tools</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Links to Papers -->
+            <div class="max-w-3xl mx-auto mt-12 bg-secondary-bg p-6 rounded-2xl">
+                <h4 class="text-xl font-semibold text-text-main mb-4">Related Papers & Resources</h4>
+                <div class="space-y-3">
+                    <!-- Interview Link (from user) -->
+                    <div class="pb-2 border-b border-gray-300">
+                        <a href="https://faculti.net/egoactive-integrated-wireless-wearable-sensors-for-capturing-infant-egocentric-auditory-visual-statistics-and-autonomic-nervous-system-function-in-the-wild" target="_blank" class="font-medium text-primary hover:text-cyan-600">
+                            Interview: The EgoActive Wearable System (Faculti.net) &rarr;
+                        </a>
+                    </div>
+                    <!-- Paper Template (for user to fill) -->
+                    <div class="pt-2">
+                        <a href="[LINK_TO_PAPER]" target="_blank" class="font-medium text-primary hover:text-cyan-600">
+                            [Title of the EgoActive Paper, e.g., "...capturing infant egocentric..."] &rarr;
+                        </a>
+                        <p class="text-sm text-text-light">[Journal/Conference, Year]</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- --- -->
+
+        <!-- 5. NEW Flagship Dataset Section -->
+        <section id="dataset" class="py-16 border-t border-gray-200 bg-secondary-bg rounded-2xl -mx-4 px-4">
+            <!-- UPDATED Heading -->
+            <h2 class="text-4xl font-bold text-center mb-12 text-text-main">EgoActive Dataset</h2>
+            <!-- REMOVED Placeholder Subheading -->
+            
+            <div class="max-w-4xl mx-auto">
+                <!-- The "Story" -->
+                <div class="text-center mb-12 p-6 bg-white rounded-2xl shadow-xl border-t-4 border-primary">
+                    <h3 class="text-2xl font-bold text-text-main mb-3">From Concept to Collection</h3>
+                    <p class="text-lg text-text-light leading-relaxed">
+                        This dataset represents a huge effort, showcasing our lab's capability to move from designing and fabricating novel devices to deploying them for large-scale, meaningful data collection in the real world.
+                    </p>
+                </div>
+    
+                <h3 class="text-3xl font-bold text-center mb-10 text-text-main">Dataset at a Glance</h3>
+    
+                <!-- Key Features Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                    
+                    <!-- Feature 1: Participants -->
+                    <div class="p-6 bg-white rounded-2xl shadow-lg">
+                        <svg class="w-12 h-12 text-primary mx-auto mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0-3.741-.56c-.047.01-.092.02-.137.03-.043.01-.084.02-.125.03-.041.01-.082.02-.123.03s-.08.02-.119.03c-.08.01-.158.02-.235.03-.077.01-.153.02-.228.02s-.15.01-.223.01h-.002a9.04 9.04 0 0 0-3.422-.566c-.33.04-.66.09-.985.15C6.02 18.6 5.252 18.88 4.5 19.23V19.5c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125v-.27c-.752-.35-1.52-.63-2.265-.88Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M12 9a3.75 3.75 0 1 0 0-7.5A3.75 3.75 0 0 0 12 9Zm0 3.75a3.75 3.75 0 1 0 0-7.5A3.75 3.75 0 0 0 12 12.75Z" /></svg>
+                        <h4 class="text-xl font-bold text-text-main mb-1">Participants</h4>
+                        <p class="text-text-light">Infant-Caregiver Dyads (~50 families)</p>
+                    </div>
+                    
+                    <!-- Feature 2: Data Type -->
+                    <div class="p-6 bg-white rounded-2xl shadow-lg">
+                        <svg class="w-12 h-12 text-primary mx-auto mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9A2.25 2.25 0 0 0 13.5 5.25h-9A2.25 2.25 0 0 0 2.25 7.5v9A2.25 2.25 0 0 0 4.5 18.75Z" /></svg>
+                        <h4 class="text-xl font-bold text-text-main mb-1">Data Type</h4>
+                        <p class="text-text-light">Multimodal (Egocentric AV, ECG, Motion)</p>
+                    </div>
+
+                    <!-- Feature 3: Design -->
+                    <div class="p-6 bg-white rounded-2xl shadow-lg">
+                        <svg class="w-12 h-12 text-primary mx-auto mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12v-.008Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75v-.008Zm0 2.25h.008v.008H9.75v-.008Zm2.25-4.5h.008v.008H12v-.008Zm1.5 0h.008v.008H13.5v-.008Zm0 2.25h.008v.008H13.5v-.008Zm0 2.25h.008v.008H13.5v-.008Z" /></svg>
+                        <h4 class="text-xl font-bold text-text-main mb-1">Design</h4>
+                        <p class="text-text-light">Longitudinal (6-15 months, every 2 months)</p>
+                    </div>
+
+                    <!-- Feature 4: Recording -->
+                    <div class="p-6 bg-white rounded-2xl shadow-lg">
+                        <svg class="w-12 h-12 text-primary mx-auto mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>
+                        <h4 class="text-xl font-bold text-text-main mb-1">Recording</h4>
+                        <p class="text-text-light">Long-form (30m-2h continuous sessions)</p>
+                    </div>
+
+                    <!-- Feature 5: Density -->
+                    <div class="p-6 bg-white rounded-2xl shadow-lg">
+                        <svg class="w-12 h-12 text-primary mx-auto mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 0 0 4.5 4.5H18a3.75 3.75 0 0 0 1.332-7.257 3 3 0 0 0-3.758-3.74 4.5 4.5 0 0 0-8.332-3.024 3.75 3.75 0 0 0-4.08 4.632A4.5 4.5 0 0 0 2.25 15Z" /></svg>
+                        <h4 class="text-xl font-bold text-text-main mb-1">Density</h4>
+                        <p class="text-text-light">Weekly bursts (2-4h/day for 7 days)</p>
+                    </div>
+
+                    <!-- Feature 6: Sync -->
+                    <div class="p-6 bg-white rounded-2xl shadow-lg">
+                        <svg class="w-12 h-12 text-primary mx-auto mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244" /></svg>
+                        <h4 class="text-xl font-bold text-text-main mb-1">Synchronization</h4>
+                        <p class="text-text-light">All infant & caregiver data is temporally aligned</p>
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="text-center mt-12 p-8 bg-white rounded-2xl shadow-xl border-2 border-dashed border-primary">
+                    <h3 class="text-2xl font-bold text-text-main mb-3">An Incredibly Valuable Resource</h3>
+                    <p class="text-lg text-text-light leading-relaxed mb-6 max-w-2xl mx-auto">
+                        This dataset of real-world multimodal data is vital for understanding development and is relevant to researchers in psychology, computer science, and beyond.
+                    </p>
+                    <a href="#contact" class="inline-block px-8 py-3 text-lg font-semibold bg-primary text-white rounded-full shadow-lg shadow-primary/50 hover:bg-cyan-600 transition duration-300 transform hover:scale-[1.02]">
+                        Collaborate With Us
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- --- -->
+
+        <!-- 6. Research Themes Section (was 5) -->
+        <section id="research" class="py-16 border-t border-gray-200">
+            <h2 class="text-4xl font-bold text-center mb-12 text-text-main">Our Core Research Areas</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Research Theme Card 1 -->
+                <div class="p-6 rounded-2xl shadow-xl bg-white border-t-4 border-primary transition duration-300 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-text-main mb-3">Learning about people through emotion and action</h3>
+                    <p class="text-text-light">Examining how infants perceive and integrate visual, auditory, and bodily cues to form coherent representations of others’ emotions and goal-directed actions.</p>
+                </div>
+
+                <!-- Research Theme Card 2 -->
+                <div class="p-6 rounded-2xl shadow-xl bg-white border-t-4 border-primary transition duration-300 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-text-main mb-3">Real-world social learning</h3>
+                    <p class="text-text-light">Analysing multimodal data (from synchronized head-mounted cameras and body-worn physiology sensors) to understand how infants attend to and learn from emotional and social cues in everyday interactions.</p>
+                </div>
+
+                <!-- Research Theme Card 3 -->
+                <div class="p-6 rounded-2xl shadow-xl bg-white border-t-4 border-primary transition duration-300 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-text-main mb-3">Method development for naturalistic developmental science</h3>
+                    <p class="text-text-light">Designing and validating tools for capturing and interpreting real-world infant experiences, including the <em>EgoActive</em> wearable system, the <em>Automatic Sustained Attention Prediction (ASAP)</em> method, and an open-source <em>ECG pipeline</em>.</p>
+                </div>
+
+                <!-- Research Theme Card 4 -->
+                <div class="p-6 rounded-2xl shadow-xl bg-white border-t-4 border-primary transition duration-300 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-text-main mb-3">Modeling dynamic social interactions</h3>
+                    <p class="text-text-light">Developing data-driven and dynamic approaches to describe how emotional expressions, physiological responses, attention, and movement unfold and influence one another over time.</p>
+                </div>
+                
+                <!-- Research Theme Card 5 -->
+                <div class="p-6 rounded-2xl shadow-xl bg-white border-t-4 border-primary transition duration-300 hover:shadow-2xl">
+                    <h3 class="text-2xl font-bold text-text-main mb-3">Developmental and translational aims</h3>
+                    <p class="text-text-light">Identifying mechanisms and early markers of adaptive and atypical socio-emotional functioning to inform early detection and intervention strategies.</p>
+                </div>
+
+            </div>
+            <div class="text-center mt-12">
+                 <a href="#contact" class="inline-block text-primary hover:text-text-main font-medium text-lg border-b border-primary hover:border-text-main transition duration-200">
+                    Interested in Participating in a Study? &rarr;
+                </a>
+            </div>
+        </section>
+
+        <!-- --- -->
+
+        <!-- 7. People Section (was 6) -->
+        <section id="people" class="py-16 border-t border-gray-200">
+            <h2 class="text-4xl font-bold text-center mb-12 text-text-main">Our Dedicated Team</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+
+                <!-- PI Card -->
+                <div class="p-6 rounded-2xl bg-secondary-bg shadow-xl border-2 border-primary">
+                    <!-- FIXED 'httpss' typo -->
+                    <img class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" src="https://placehold.co/96x96/f0f9ff/06b6d4?text=PI" alt="Principal Investigator Photo" onerror="this.onerror=null; this.src='https://placehold.co/96x96/f0f9ff/06b6d4?text=PI'">
+                    <h3 class="text-xl font-bold text-text-main">[Dr. Ava Chen]</h3>
+                    <p class="text-primary font-medium">Principal Investigator</p>
+                </div>
+
+                <!-- Postdoc Card -->
+                <div class="p-6 rounded-2xl bg-secondary-bg shadow-lg">
+                    <!-- FIXED broken src="https" and onerror -->
+                    <img class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" src="https://placehold.co/96x96/f0f9ff/06b6d4?text=JM" alt="Postdoc Photo" onerror="this.onerror=null; this.src='https://placehold.co/96x96/f0f9ff/06b6d4?text=JM'">
+                    <h3 class="text-xl font-bold text-text-main">Jane Miller</h3>
+                    <p class="text-primary font-medium">Postdoctoral Fellow</p>
+                </div>
+
+                <!-- PhD Student Card -->
+                <div class="p-6 rounded-2xl bg-secondary-bg shadow-lg">
+                    <!-- FIXED broken 'Example:' in onerror -->
+                    <img class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" src="https://placehold.co/96x96/f0f9ff/06b6d4?text=RT" alt="PhD Student Photo" onerror="this.onerror=null; this.src='https://placehold.co/96x96/f0f9ff/06b6d4?text=RT'">
+                    <h3 class="text-xl font-bold text-text-main">Robert Thomas</h3>
+                    <p class="text-primary font-medium">PhD Candidate</p>
+                </div>
+
+                <!-- Research Assistant Card -->
+                <div class="p-6 rounded-2xl bg-secondary-bg shadow-lg">
+                    <img class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" src="https://placehold.co/96x96/f0f9ff/06b6d4?text=SK" alt="Research Assistant Photo" onerror="this.onerror=null; this.src='https://placehold.co/96x96/f0f9ff/06b6d4?text=SK'">
+                    <h3 class="text-xl font-bold text-text-main">Sarah Kelly</h3>
+                    <p class="text-primary font-medium">Research Assistant</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- --- -->
+
+        <!-- 8. Publications Section (was 7) -->
+        <section id="publications" class="py-16 border-t border-gray-200">
+            <h2 class="text-4xl font-bold text-center mb-12 text-text-main">Key Publications</h2>
+            <div class="max-w-4xl mx-auto space-y-6">
+
+                <!-- Publication 1 (Template) -->
+                <div class="p-4 bg-secondary-bg rounded-xl shadow-md hover:shadow-lg transition duration-200 border-l-4 border-primary">
+                    <p class="text-lg font-semibold text-text-main">
+                        <a href="[LINK_TO_PAPER]" target="_blank" class="hover:text-primary transition duration-200">
+                            [Title of the Paper Goes Here]
+                        </a>
+                    </p>
+                    <p class="text-sm text-text-light mt-1">
+                        [Author, A.], <span class="font-bold">[Lab Member, B.]</span>, & [Author, C.] | <em class="text-text-light">[Journal Name]</em> | [Year]
+                    </Type>
+                </div>
+
+                <!-- Publication 2 (Template Example) -->
+                <div class="p-4 bg-secondary-bg rounded-xl shadow-md hover:shadow-lg transition duration-200 border-l-4 border-primary">
+                    <p class="text-lg font-semibold text-text-main">
+                        <a href="#" target="_blank" class="hover:text-primary transition duration-200">
+                            The Role of Gaze Following in Developing Theory of Mind in Toddlers
+                        </a>
+                    </p>
+                    <p class="text-sm text-text-light mt-1">
+                        Chen A, Miller J, <span class="font-bold">Thomas R</span>, et al. | <em class="text-text-light">Developmental Science</em> | 2024
+                    </p>
+                </div>
+
+                <!-- Publication 3 (Template Example) -->
+                <div class="p-4 bg-secondary-bg rounded-xl shadow-md hover:shadow-lg transition duration-200 border-l-4 border-primary">
+                    <p class="text-lg font-semibold text-text-main">
+                        <a href="#" target="_blank" class="hover:text-primary transition duration-200">
+                            Parental Speech Complexity Predicts Vocabulary Size at Age Three
+                        </a>
+                    </p>
+                    <p class="text-sm text-text-light mt-1">
+                        Thomas R, <span class="font-bold">Chen A</span>, Smith K. | <em class="text-text-light">Child Development</em> | 2023
+                    </T>
+                </div>
+
+            </div>
+
+            <!-- Link to Google Scholar Profile -->
+            <div class="text-center mt-12">
+                <a href="[YOUR_GOOGLE_SCHOLAR_LINK]" target="_blank" class="inline-block px-6 py-3 text-base font-semibold bg-gray-200 text-text-light rounded-full shadow-sm hover:bg-gray-300 transition duration-300">
+                    View Full List on Google Scholar
+                </a>
+            </div>
+        </section>
+
+        <!-- --- -->
+
+        <!-- 9. Contact Section (was 8) -->
+        <section id="contact" class="py-16 border-t border-gray-200">
+            <h2 class="text-4xl font-bold text-center mb-8 text-text-main">Reach Out to Us</h2>
+            <div class="max-w-xl mx-auto p-8 rounded-3xl shadow-2xl bg-secondary-bg border-t-4 border-primary">
+                <div class="space-y-4">
+                    <p class="text-lg text-text-main font-semibold">
+                        Principal Investigator: <span class="text-primary">[Dr. Ava Chen]</span>
+                    </p>
+                    <p class="text-text-light flex items-center">
+                        <svg class="w-5 h-5 mr-3 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-9 13V5a2 2 0 00-2-2H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V8"></path></svg>
+                        <a href="mailto:pi.email@university.edu" class="text-primary hover:text-cyan-600 transition duration-200 font-medium">pi.email@university.edu</a>
+                    </Two>
+                    <p class="text-text-light flex items-center">
+                        <svg class="w-5 h-5 mr-3 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+Setting: [Building Name], Room [Number] | [University Name]
+                    </p>
+                    <div class="pt-4">
+                        <p class="font-semibold text-text-main">
+                            We are currently recruiting participants!
+                        </p>
+                        <p class="text-sm text-text-light">
+                            If you have children between the ages of 0 and 5, please contact us to learn about participating in our research.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 border-t border-gray-200 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-sm text-text-light">
+            <p>&copy; <span id="year-lab"></span> The [PI Name] Developmental Psychology Lab. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year-lab').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
+
+
+
